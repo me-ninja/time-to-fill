@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Tank Filler Simulator</h1>
+
+    <label for="tankShape">Select Tank Shape:</label>
+
+    <select id="tankShape">
+      <option value="cylinder">Cylinder</option>
+      <option value="cube">Cube</option>
+      <option value="prism">Rectangular Prism</option>
+      <option value="pyramid">Truncated Pyramid</option>
+      <option value="complex">Complex</option>
+    </select>
+
+    <div id="shapeInputs" class="controls"></div>
+
+    <button onclick="calculateVolume()">Calculate Volume</button>
+    <div id="volumeDisplay">Volume: 0 m³</div>
+
+    <div class="controls">
+      <input type="number" id="capacity" placeholder="Tank Capacity (L)" />
+      <input type="number" id="flowRate" placeholder="Flow Rate (L/s)" />
+      <br />
+      <button onclick="startFilling()">Start Filling</button>
+      <button onclick="resetTank()">Reset</button>
+    </div>
+
+    <div class="tank">
+      <div class="liquid" id="liquid"></div>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+      <div class="progress-label" id="progressLabel">0%</div>
+    </div>
+
+    <div class="timer" id="timer">Time: 0s</div>
+    <div class="time-left" id="timeLeft">Time Left: 0s</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
